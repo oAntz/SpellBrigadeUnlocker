@@ -8,6 +8,18 @@ Skip the insane 1.0 grind. Unlock everything in The Spell Brigade instantly. No 
 
 If you're frustrated by the 1.0 update that made the grind x3-x5 worse, removed achievement-based unlocks, and inflated upgrade costs, this tool fixes all of that in seconds.
 
+## What's New in v1.1
+
+Game version **1.3.3** support, and the save format re-verified against a clean wipe:
+
+- **Covenants now actually unlock.** The game no longer derives them from prestige - covenant stacks live in `UnlockedCurses`. Previous builds only set Prestige 2 / ascend-ready, so covenants stayed locked. All 8 covenants (all stacks) are now written directly.
+- Updated for 1.3.3: 174 challenges, 17 characters (Illusion Mage, Potato Mage), 5 worlds (Swamp), 30 valid artifacts.
+- Fixed a save-corruption bug when completing challenges on a brand new save (entries were inserted at a stale offset, which blanked the save on load).
+- Added a structural save validation gate: if an edit would produce a bad save, the file is left untouched instead of being written.
+- Fresh-save support: empty character tables are populated correctly, with valid separators.
+
+---
+
 If this tool helped you out, feel free to toss a donation: https://paypal.me/oAntz333
 
 ---
@@ -27,16 +39,15 @@ This tool lets you skip all of that and actually enjoy the game with your friend
 
 ## What It Unlocks
 
-- All quests completed (all 7 tabs: Missions, Wizards, Spells, Outfits, Scrolls, Ascension, Misc)
+- All quests completed (all 174 challenges across all 7 tabs)
 - All outfits and skins
-- All covenants (sets characters to Prestige 2 + ascend-ready)
+- All covenants (all 8 unlocked, all stacks - written directly to the save)
 - All upgrades maxed
 - All enchantment masteries unlocked
 - All infusion elements
 - All titles unlocked
 - All threat levels / difficulties unlocked
-- All artifacts and objectives
-- All realms
+- All 30 artifacts, 11 objectives and 5 realms
 - 9,999,999 gold
 - Steam achievements sync automatically on game launch
 
@@ -99,7 +110,7 @@ Run the script and paste the path when prompted.
 ## Options
 
 ### 1. Unlock All
-Everything listed above in one shot. Best for most people.
+Everything listed above in one shot, including all 8 covenants at max stacks. Best for most people.
 
 ### 2. Custom Prestige
 Set a specific prestige level for all characters. Prestige is the progression system where you reset a character's rank to gain permanent bonuses and new abilities. Higher prestige = stronger characters. Prestige 2 unlocks all covenants (passive perks).
@@ -143,7 +154,7 @@ Make sure the game is fully closed (check system tray). If your save got reset, 
 ## Spell Brigade Guides. The Fast Way
 
 ### How to Unlock Covenants in The Spell Brigade
-Normally you need to reach Prestige 2 on each character to unlock all their covenants. That means hitting max rank (Rank 10), ascending, grinding back to Rank 10, and ascending again, per character. With this tool, run "Unlock All" and every character is set to Prestige 2 with all covenants unlocked instantly.
+Normally you need to reach Prestige 2 on each character to unlock all their covenants. That means hitting max rank (Rank 10), ascending, grinding back to Rank 10, and ascending again, per character. With this tool, run "Unlock All" and every character is set to Prestige 2 AND the full covenant unlock list is written to the save, so all covenants are available immediately.
 
 <p align="center">
   <img src="images/covenants-unlocked.png" alt="All covenants unlocked with Devotion 25" width="400">

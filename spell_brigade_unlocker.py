@@ -17,31 +17,47 @@ DEFAULT_SAVE_DIR = os.path.join(
     r"AppData\LocalLow\BoltBlasterGames\TheSpellBrigade"
 )
 
-ALL_CHALLENGE_IDS = list(range(149))
+ALL_CHALLENGE_IDS = list(range(174))
 ALL_OLD_CHALLENGE_IDS = list(range(1, 106))
 ALL_ELEMENT_IDS = list(range(21))
 ALL_OBJECTIVES = list(range(11))
-ALL_ARTIFACTS = [1, 3, 5, 6, 7, 8, 9, 13, 15, 16, 17, 19, 20]
+ALL_ARTIFACTS = [0, 1, 2, 3, 4, 5, 6, 8, 9, 11, 12, 13, 15, 16, 17, 18, 19, 20,
+                 21, 22, 23, 24, 25, 27, 28, 29, 30, 31, 32, 33]
+ALL_CURSE_IDS = [2, 3, 3, 0, 0, 0, 4, 4, 4, 6, 6, 6, 1, 5, 5, 5, 7]
 ALL_UPGRADE_IDS = list(range(20))
 MAX_NEW_UPGRADE_LEVEL = 6
 MAX_OLD_UPGRADE_LEVEL = 4
 
 CHALLENGE_TARGET_VALUES = {
-    5: 8000, 6: 3000000, 7: 800000, 8: 12000, 9: 15000,
-    10: 21, 11: 5, 14: 5, 15: 8, 16: 7, 17: 14,
-    18: 11, 19: 5, 20: 12, 21: 25, 22: 40,
-    23: 2100, 26: 9100, 29: 35, 31: 450, 32: 38,
-    37: 1500, 38: 315000, 53: 300, 54: 410, 56: 13, 57: 12,
-    58: 1100, 59: 90, 106: 50, 107: 440, 110: 3, 111: 8,
-    112: 12, 115: 10, 116: 5, 117: 900, 121: 100,
-    128: 850, 131: 13000, 132: 4, 133: 4, 134: 4,
+    0: 1, 1: 1, 2: 1, 3: 1, 4: 1, 5: 8000, 6: 3000000, 7: 800000, 8: 12000,
+    9: 15000, 10: 21, 11: 5, 12: 1, 13: 1, 14: 5, 15: 8, 16: 7, 17: 14,
+    18: 11, 19: 5, 20: 12, 21: 25, 22: 40, 23: 2100, 24: 1, 25: 1, 26: 9100,
+    27: 1, 28: 1, 29: 35, 30: 1, 31: 450, 32: 38, 33: 1, 34: 1, 35: 1,
+    36: 1, 37: 1500, 38: 315000, 39: 1, 40: 1, 41: 1, 42: 1, 43: 1, 44: 1,
+    45: 1, 46: 1, 47: 1, 48: 1, 49: 1, 50: 1, 51: 1, 52: 1, 53: 300, 54: 410,
+    55: 1, 56: 13, 57: 12, 58: 1100, 59: 90, 60: 1, 61: 1, 62: 1, 63: 1,
+    64: 1, 65: 1, 66: 1, 67: 1, 68: 1, 69: 1, 70: 1, 71: 1, 72: 1, 73: 1,
+    74: 1, 75: 1, 76: 1, 77: 1, 78: 1, 79: 1, 80: 1, 81: 1, 82: 1, 83: 1,
+    84: 1, 85: 1, 86: 1, 87: 1, 88: 1, 89: 1, 90: 1, 91: 1, 92: 1, 93: 1,
+    94: 1, 95: 1, 96: 1, 97: 1, 98: 1, 99: 1, 100: 1, 101: 1, 102: 1,
+    103: 1, 104: 1, 105: 1, 106: 50, 107: 440, 108: 1, 109: 1, 110: 3,
+    111: 8, 112: 12, 113: 1, 114: 1, 115: 10, 116: 5, 117: 900, 118: 1,
+    119: 1, 120: 1, 121: 100, 122: 1, 123: 1, 124: 1, 125: 1, 126: 1,
+    127: 1, 128: 850, 129: 1, 130: 1, 131: 13000, 132: 4, 133: 4, 134: 4,
+    135: 20, 136: 100000, 137: 35, 138: 1235813, 139: 40000, 140: 7000,
+    141: 18000, 142: 90, 143: 80000, 144: 10000, 145: 300, 146: 5, 147: 99,
+    148: 6000, 149: 1, 150: 114, 151: 1, 152: 1, 153: 1, 154: 600, 155: 20,
+    156: 1, 157: 1, 158: 1, 159: 1, 160: 8, 161: 1, 162: 1, 163: 333,
+    164: 1, 165: 3, 166: 1, 167: 125, 168: 1, 169: 1, 170: 1, 171: 1,
+    172: 1, 173: 1,
 }
 
 CHAR_NAMES = {
     0: "Reginald", 1: "MoonMage", 2: "SunMage (Aldric)", 3: "KeyMage (Kavin)",
     4: "Ludwig", 5: "Campanelli", 6: "Hatty", 7: "WizardKing (Balthazar)",
     8: "StarMage", 9: "Smithy", 10: "BirdMage (Maggie)", 11: "PlantMage (Bryony)",
-    12: "FluteMage (Pipwick)", 13: "VampireMage", 14: "BellMage (Knelly)"
+    12: "FluteMage (Pipwick)", 13: "VampireMage", 14: "BellMage (Knelly)",
+    15: "IllusionMage", 16: "PotatoMage"
 }
 
 
@@ -121,7 +137,7 @@ def get_current_state(save_dir):
                 break
     section = text[rp_dict_start:rp_dict_end + 1]
 
-    for cid in range(15):
+    for cid in range(17):
         pattern = rf'{cid}:\{{[^}}]*?"CurrentRank" : (\d+)[^}}]*?"ProgressTowardsNextRank" : ([0-9.]+)[^}}]*?"Prestige" : (\d+)'
         m = re.search(pattern, section, re.DOTALL)
         if m:
@@ -183,30 +199,53 @@ def ensure_characters_exist(text):
     if rp_start < 0:
         return text
     brace_start = text.find('{', rp_start + 25)
-    brace_end = text.find('}', brace_start + 1)
-    content = text[brace_start + 1:brace_end].strip()
-    if content:
+    depth = 0
+    brace_end = brace_start
+    for j in range(brace_start, len(text)):
+        if text[j] == '{':
+            depth += 1
+        elif text[j] == '}':
+            depth -= 1
+            if depth == 0:
+                brace_end = j
+                break
+    section = text[brace_start:brace_end + 1]
+    present = set(int(m.group(1)) for m in re.finditer(r'(?<!\d)(\d+):\{', section))
+    missing = [c for c in range(17) if c not in present]
+    if not missing:
         return text
-    indent = '\t\t\t\t'
-    inner = indent + '\t'
-    entries = []
-    for cid in range(15):
-        entries.append(
-            f'{indent}{cid}:{{\r\n'
-            f'{inner}"CurrentRank" : 1,\r\n'
-            f'{inner}"ProgressTowardsNextRank" : 0,\r\n'
-            f'{inner}"Prestige" : 0\r\n'
-            f'{indent}}}'
-        )
-    new_content = '{\r\n' + ',\r\n'.join(entries) + '\r\n\t\t\t}'
-    text = text[:brace_start] + new_content + text[brace_end + 1:]
-    return text
 
+    indent = '\t\t\t\t'
+    indent_m = re.search(r'\n(\t+)\d+:\{', section)
+    if indent_m:
+        indent = indent_m.group(1)
+    inner = indent + '\t'
+
+    def entry(cid, rank, prestige):
+        return (f'{indent}{cid}:{{\r\n'
+                f'{inner}"CurrentRank" : {rank},\r\n'
+                f'{inner}"ProgressTowardsNextRank" : 0,\r\n'
+                f'{inner}"Prestige" : {prestige}\r\n'
+                f'{indent}}}')
+
+    body = section[1:-1].strip()
+    if body:
+        additions = ','.join(entry(c, 1, 0) for c in missing)
+        section = section[:-1].rstrip() + ',\r\n' + additions + '\r\n\t\t\t}'
+    else:
+        joined = ',\r\n'.join(entry(c, 1, 0) for c in missing)
+        section = '{\r\n' + joined + '\r\n\t\t\t}'
+    return text[:brace_start] + section + text[brace_end + 1:]
 
 def add_all_infusions(text):
     all_elements_str = ','.join(str(e) for e in ALL_ELEMENT_IDS)
     new_list = '\r\n\t\t\t\t' + all_elements_str + '\r\n\t\t\t'
     return re.sub(r'("InfusedElements" : \[)[^\]]*(\])', r'\g<1>' + new_list + r'\2', text)
+
+
+def unlock_all_curses(text):
+    new_list = '\r\n\t\t\t\t' + ','.join(str(c) for c in ALL_CURSE_IDS) + '\r\n\t\t\t'
+    return re.sub(r'("UnlockedCurses" : \[)[^\]]*(\])', r'\g<1>' + new_list + r'\2', text)
 
 
 def max_upgrades(text):
@@ -226,7 +265,9 @@ def max_upgrades(text):
 
 
 def set_total_artifacts(text):
-    return re.sub(r'"TotalCollectedArtifacts" : \d+', '"TotalCollectedArtifacts" : 45', text)
+    def bump(m):
+        return '"TotalCollectedArtifacts" : %d' % max(int(m.group(1)), len(ALL_ARTIFACTS))
+    return re.sub(r'"TotalCollectedArtifacts" : (\d+)', bump, text)
 
 
 def complete_old_challenges(text):
@@ -275,7 +316,7 @@ def complete_old_challenges(text):
 
 
 def complete_world_difficulties(text):
-    all_worlds = '0:[\r\n\t\t\t\t\t0,1,2\r\n\t\t\t\t],1:[\r\n\t\t\t\t\t0,1,2\r\n\t\t\t\t],2:[\r\n\t\t\t\t\t0,1,2\r\n\t\t\t\t],3:[\r\n\t\t\t\t\t0,1,2\r\n\t\t\t\t]'
+    all_worlds = ','.join('%d:[\r\n\t\t\t\t\t0,1,2\r\n\t\t\t\t]' % w for w in range(5))
     pattern = r'("CompletedDifficultiesPerWorld" : \{)[^}]*(?:\[[^\]]*\][^}]*)*(\})'
     start = text.find('"CompletedDifficultiesPerWorld"')
     if start < 0:
@@ -342,6 +383,18 @@ def complete_all_challenges(text):
 
     missing_ids = set(ALL_CHALLENGE_IDS) - existing_ids
     if missing_ids:
+        # section shrank/grew during the substitutions above: re-scan it
+        depth = 0
+        for j in range(brace_pos, len(section)):
+            if section[j] == '{':
+                depth += 1
+            elif section[j] == '}':
+                depth -= 1
+                if depth == 0:
+                    dict_end = j
+                    break
+        ch_dict = section[brace_pos:dict_end + 1]
+
         indent = '\t\t\t\t'
         indent_m = re.search(r'\n(\t+)\d+:\{', ch_dict)
         if indent_m:
@@ -370,6 +423,37 @@ def complete_all_challenges(text):
     return before + section
 
 
+def validate_save_text(text):
+    """Cheap structural check so a bad edit never reaches the disk."""
+    depth = 0
+    for ch in text:
+        if ch == '{':
+            depth += 1
+        elif ch == '}':
+            depth -= 1
+            if depth < 0:
+                return "unbalanced braces"
+    if depth != 0:
+        return "unbalanced braces"
+    depth = 0
+    for ch in text:
+        if ch == '[':
+            depth += 1
+        elif ch == ']':
+            depth -= 1
+            if depth < 0:
+                return "unbalanced brackets"
+    if depth != 0:
+        return "unbalanced brackets"
+    for key in ('"Gold"', '"RankProgressPerCharacter"', '"New_ProgressForChallenges"',
+                '"CompletedDifficultiesPerWorld"', '"CollectedArtifacts"'):
+        if text.count(key) != 1:
+            return f"missing or duplicated {key}"
+    for bad in re.findall(r'\{\s*\}', text):
+        pass
+    return None
+
+
 def process_slots(save_dir, operations):
     slots = sorted([f for f in os.listdir(save_dir) if f.startswith('save_slot_')])
     for slot_name in slots:
@@ -377,8 +461,14 @@ def process_slots(save_dir, operations):
         raw, salt = decrypt_file(slot_path)
         text = raw.decode('utf-8')
 
+        before_snapshot = text
         for op in operations:
             text = op(text)
+
+        err = validate_save_text(text)
+        if err:
+            print(f"  {slot_name}: ABORTED ({err}) - save left untouched")
+            raise SystemExit(1)
 
         encrypt_file(text.encode('utf-8'), salt, slot_path)
         print(f"  {slot_name}: done")
@@ -390,7 +480,7 @@ def show_status(save_dir):
     print(f"\n  GOLD: {gold:,}")
 
     print("\n  CHARACTERS:")
-    for cid in range(15):
+    for cid in range(17):
         if cid in chars:
             c = chars[cid]
             name = CHAR_NAMES.get(cid, f"Unknown_{cid}")
@@ -468,7 +558,7 @@ def main():
     print("       - Max all upgrades")
     print("       - Set gold to 9,999,999")
     print("       - Set all characters to Prestige 2 + ascend-ready")
-    print("       - Covenants unlock at P2 via in-game ascension")
+    print("       - Unlock all 8 covenants (all stacks)")
     print()
     print("    2. Set custom prestige level + ascend-ready")
     print("       - Choose your prestige level for all characters")
@@ -511,6 +601,7 @@ def main():
             complete_world_difficulties,
             complete_objectives,
             complete_artifacts,
+            unlock_all_curses,
             max_upgrades,
             set_total_artifacts,
             lambda t: set_gold(t, 9999999),
@@ -549,6 +640,8 @@ def main():
             operations.append(add_all_infusions)
         if input("    Set ascend-ready? (y/n): ").strip().lower() == 'y':
             operations.append(set_ascend_ready)
+        if input("    Unlock all covenants? (y/n): ").strip().lower() == 'y':
+            operations.append(unlock_all_curses)
         set_p = input("    Set prestige? (enter number or 'n' to skip): ").strip()
         if set_p.lower() != 'n':
             try:
